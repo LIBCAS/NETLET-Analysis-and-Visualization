@@ -273,12 +273,12 @@ export class ProfessionsComponent {
         borderColor: '#ccc',
         borderWidth: 1,
         orient: 'vertical',
-        padding: 0,
+        padding: 10,
         textStyle: {
           width: 120, //set to grid right - item width (default 25) - 5 set tooltip right to grid right
           overflow: 'truncate',
         },
-        right: 10,
+        right: 20,
         data: data.map(a => a.name),
         formatter: name => {
           const value = data.find(row => row.name === name)?.value ?? 0;
@@ -296,7 +296,7 @@ export class ProfessionsComponent {
         {
           type: 'pie',
           radius: '55%',
-          center: ['30%', '50%'],
+          center: ['40%', '50%'],
           selectedMode: 'single',
           data: data
         }
@@ -350,8 +350,8 @@ export class ProfessionsComponent {
         backgroundColor: '#fff',
         borderColor: '#ccc',
         borderWidth: 1,
-        right: 10,
-        padding: 0,
+        right: 20,
+        padding: 10,
         textStyle: {
           width: 120, //set to grid right - item width (default 25) - 5 set tooltip right to grid right
           overflow: 'truncate',
@@ -373,7 +373,7 @@ export class ProfessionsComponent {
         {
           type: 'pie',
           radius: '55%',
-          center: ['30%', '50%'],
+          center: ['40%', '50%'],
           selectedMode: 'single',
           data: data
         }

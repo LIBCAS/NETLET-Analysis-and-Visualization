@@ -9,8 +9,8 @@
 }
 
 .app-professions-pies {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  // display: grid;
+  // grid-template-columns: repeat(2, minmax(0, 1fr));
 
   mat-card {
     @include mat.card-overrides((outlined-outline-width: 0));
