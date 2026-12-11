@@ -231,7 +231,7 @@ export class IdentityComponent {
     let max = 1000;
     if (buckets) {
       buckets.forEach((t: any) => {
-        if (t.date_year_min === 0) {
+        if (t.date_year_min === 0 && t.date_computed_min_s) {
           const y = parseInt(t.date_computed_min_s.split('-')[0]);
           min = min > y ? y : min;
         } else {
