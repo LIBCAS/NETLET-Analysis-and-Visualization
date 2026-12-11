@@ -53,7 +53,7 @@
 
   <as-split-area class="app-analysis-results">
     <div class="app-view-content app-analysis-content">
-      <!-- <nav class="app-view-breadcrumbs" [attr.aria-label]="'timeline.breadcrumbs' | translate">
+      <nav class="app-view-breadcrumbs" [attr.aria-label]="'timeline.breadcrumbs' | translate">
         <ol>
           <li>
             <a routerLink="/" queryParamsHandling="preserve">{{ 'navbar.search' | translate }}</a>
@@ -63,15 +63,15 @@
             {{ 'home.relation.header' | translate }}
           </li>
         </ol>
-      </nav> -->
+        <button mat-icon-button type="button" class="app-years-button" [title]="'action.toggle_years_chart' | translate" (click)="state.showYears.set(!state.showYears())">
+          <mat-icon aria-hidden="true">bar_chart</mat-icon>
+        </button>
+      </nav>
 
       <header class="app-view-header app-view-card">
         <p>{{ 'home.relation.header' | translate }}</p>
         <h1>{{ 'relation.title' | translate }}</h1>
         <div>{{ 'home.relation.text_long' | translate }}</div>
-        <button mat-icon-button type="button" class="app-years-button" [title]="'action.toggle_years_chart' | translate" (click)="state.showYears.set(!state.showYears())">
-          <mat-icon aria-hidden="true">bar_chart</mat-icon>
-        </button>
       </header>
 
       <div class="app-view-network-workspace app-analysis-workspace app-analysis-graph">
